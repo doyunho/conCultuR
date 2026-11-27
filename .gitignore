@@ -1,0 +1,15 @@
+paper/
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+doc/
+Meta/
+docs/
+*.tar.gz
+*.Rcheck/
+Rplots.pdf
+README_files/
+CRAN-SUBMISSION
+desktop.ini

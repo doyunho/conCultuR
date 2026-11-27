@@ -1,0 +1,12 @@
+^.*\.Rproj$
+^\.Rproj.user$
+^README_files$
+^doc$
+^Meta$
+^\.github$
+^pkgdown$
+^_pkgdown\.yml$
+^Rplots\.pdf$
+^paper$
+^cran-comments\.md$
+^CRAN-SUBMISSION$
